@@ -83,6 +83,3 @@ Government College of Technology, Coimbatore.
 - Gowtham R
 - Antosanjay S
 
-## Credits
-
-Based on [Simple Programmable Robotic Arm](https://www.hackster.io/ChanR19/simple-programmable-robotic-arm-bd28a0) by Ryan Chan, published under GPL3+.
