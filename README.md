@@ -1,5 +1,13 @@
 # Programmable Robotic Arm with Arduino
+<p align="center">
+  <img src="robotic-arm-banner.gif" alt="Programmable Robotic Arm: 3 servo joints, 5 saved positions, Arduino Uno" width="100%">
+</p>
 
+<p align="center">
+  <img alt="Arduino Uno" src="https://img.shields.io/badge/Arduino-Uno-1C1F26">
+  <img alt="Servos: 3x SG90" src="https://img.shields.io/badge/Servos-3x%20SG90-E2482D">
+  <img alt="Saved positions: 5" src="https://img.shields.io/badge/Saved%20positions-5-12805C">
+</p>
 A low-cost cardboard robotic arm with three servo joints. You move it by turning three potentiometers, save up to five positions with a button, and then have the arm replay them in order.
 
 Built by a team of four third-year Electronics and Communication Engineering students in 2022.
